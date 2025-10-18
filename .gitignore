@@ -1,0 +1,10 @@
+# Ignore cache and system files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.env
+*.zip
+*.tar.gz
+*.pth
+*.pt
